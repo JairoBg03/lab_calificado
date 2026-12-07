@@ -1,0 +1,4 @@
+# Google App Engine: PHP 8.3
+# Punto de entrada: api/index.php
+runtime: php83
+entrypoint: serve api/index.php

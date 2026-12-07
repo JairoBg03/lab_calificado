@@ -1,7 +1,7 @@
 <?php
 /**
  * Tabla de multiplicar en PHP (del 1 al 10)
- * Permite cambiar el número por parámetro GET (?num=7) o línea de comandos (php tabla_multiplicar.php 7)
+ * Permite cambiar el número por parámetro GET (?num=7) o línea de comandos (php api/index.php 7)
  */
 
 // Obtener el número desde CLI, GET o usar 5 por defecto
